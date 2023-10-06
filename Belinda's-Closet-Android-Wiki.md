@@ -26,6 +26,8 @@ This is intended to guide people in the conceptual structure of the app navigati
 
 ![belindas_closet_mobile_720](https://github.com/SeattleColleges/belindas-closet-android/assets/80282265/a743572c-a8f1-4e42-b431-5c6b1c734af7)
 
+[A larger version of this pdf at this link.](https://github.com/SeattleColleges/belindas-closet-android/files/12825887/Belindas.Closet.Mobile.pdf)
+
 ---
 
 ## Purpose
