@@ -86,6 +86,7 @@ Information on configuring authentication features.
 - [Muhammadou Drammeh](https://github.com/MuhammadNSC) - Developer
 - [Nickolas Ramirez](https://github.com/nickolasram) - Developer
 - [Troy Pham](https://github.com/TroyFPV48) - Developer
+- [Intisar Osman](https://github.com/intisarosman1) - Developer
 
 ### Special Thanks
 
