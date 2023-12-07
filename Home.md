@@ -7,6 +7,7 @@ Welcome to the belindas-closet-android wiki!
 
 ## Development
 This section outlines the development environment and practices.
+* [User Story & Issue Naming Conventions](https://github.com/SeattleColleges/belindas-closet/wiki/User-Story-&-Issue-Naming-Conventions)
 * [Git Branch Naming Convention](https://github.com/SeattleColleges/belindas-closet/wiki/Development#git-branch-naming-convention)
 * [Pull Request Guidelines](https://github.com/SeattleColleges/belindas-closet/wiki/Push-Pull-Request-Guidelines)
 
